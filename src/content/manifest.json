@@ -1,0 +1,866 @@
+{
+ "portraits/hero-motion-bg.webp": {
+  "w": 2400,
+  "h": 1600,
+  "alpha": false,
+  "kb": 308
+ },
+ "portraits/hero-seated.webp": {
+  "w": 1341,
+  "h": 809,
+  "alpha": true,
+  "kb": 67
+ },
+ "portraits/about-arms-crossed.webp": {
+  "w": 950,
+  "h": 1262,
+  "alpha": true,
+  "kb": 70
+ },
+ "portraits/vision-profile.webp": {
+  "w": 417,
+  "h": 950,
+  "alpha": true,
+  "kb": 34
+ },
+ "portraits/education-speaking.webp": {
+  "w": 363,
+  "h": 520,
+  "alpha": true,
+  "kb": 17
+ },
+ "portraits/projects-profile.webp": {
+  "w": 417,
+  "h": 950,
+  "alpha": true,
+  "kb": 34
+ },
+ "portraits/connect-phone.webp": {
+  "w": 570,
+  "h": 844,
+  "alpha": true,
+  "kb": 53
+ },
+ "icons/social-3d.webp": {
+  "w": 616,
+  "h": 263,
+  "alpha": true,
+  "kb": 30
+ },
+ "icons/premiere.webp": {
+  "w": 146,
+  "h": 146,
+  "alpha": true,
+  "kb": 2
+ },
+ "icons/illustrator.webp": {
+  "w": 174,
+  "h": 174,
+  "alpha": true,
+  "kb": 3
+ },
+ "icons/photoshop.webp": {
+  "w": 126,
+  "h": 126,
+  "alpha": true,
+  "kb": 1
+ },
+ "icons/figma.webp": {
+  "w": 172,
+  "h": 172,
+  "alpha": true,
+  "kb": 3
+ },
+ "icons/capcut.webp": {
+  "w": 264,
+  "h": 264,
+  "alpha": true,
+  "kb": 4
+ },
+ "icons/canva.webp": {
+  "w": 179,
+  "h": 179,
+  "alpha": false,
+  "kb": 2
+ },
+ "photography/code-c-1.webp": {
+  "w": 630,
+  "h": 450,
+  "alpha": false,
+  "kb": 54
+ },
+ "photography/code-c-2.webp": {
+  "w": 630,
+  "h": 450,
+  "alpha": false,
+  "kb": 44
+ },
+ "photography/code-c-3.webp": {
+  "w": 630,
+  "h": 450,
+  "alpha": false,
+  "kb": 43
+ },
+ "photography/code-c-4.webp": {
+  "w": 630,
+  "h": 450,
+  "alpha": false,
+  "kb": 56
+ },
+ "photography/francotech-1.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 53
+ },
+ "photography/francotech-2.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 65
+ },
+ "photography/francotech-3.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 56
+ },
+ "photography/francotech-4.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 61
+ },
+ "photography/promote-product-1.webp": {
+  "w": 512,
+  "h": 384,
+  "alpha": false,
+  "kb": 36
+ },
+ "photography/promote-product-2.webp": {
+  "w": 768,
+  "h": 576,
+  "alpha": false,
+  "kb": 38
+ },
+ "photography/promote-product-3.webp": {
+  "w": 500,
+  "h": 282,
+  "alpha": false,
+  "kb": 22
+ },
+ "photography/promote-product-4.webp": {
+  "w": 807,
+  "h": 605,
+  "alpha": false,
+  "kb": 49
+ },
+ "photography/greenlink-1.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 43
+ },
+ "photography/greenlink-2.webp": {
+  "w": 576,
+  "h": 768,
+  "alpha": false,
+  "kb": 37
+ },
+ "photography/greenlink-3.webp": {
+  "w": 1143,
+  "h": 857,
+  "alpha": false,
+  "kb": 150
+ },
+ "photography/greenlink-4.webp": {
+  "w": 455,
+  "h": 340,
+  "alpha": false,
+  "kb": 19
+ },
+ "achievements/dgiy-top-winner.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 143
+ },
+ "achievements/empowering-entrepreneurs.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 155
+ },
+ "achievements/go-digital-cambodia.webp": {
+  "w": 1600,
+  "h": 897,
+  "alpha": false,
+  "kb": 76
+ },
+ "achievements/actsmart-cohort-2.webp": {
+  "w": 1600,
+  "h": 897,
+  "alpha": false,
+  "kb": 48
+ },
+ "achievements/youth21.webp": {
+  "w": 1600,
+  "h": 897,
+  "alpha": false,
+  "kb": 58
+ },
+ "achievements/smart-minds-cambodia.webp": {
+  "w": 1600,
+  "h": 897,
+  "alpha": false,
+  "kb": 81
+ },
+ "achievements/best-growth-award.webp": {
+  "w": 1600,
+  "h": 1415,
+  "alpha": false,
+  "kb": 174
+ },
+ "experience/community-classroom.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 71
+ },
+ "experience/community-selfie.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 224
+ },
+ "experience/community-donation.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 136
+ },
+ "experience/community-schoolyard.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 222
+ },
+ "experience/community-group.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 359
+ },
+ "experience/work-actsmart.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 86
+ },
+ "experience/work-pilot-certificate.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 87
+ },
+ "experience/work-event-group.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 129
+ },
+ "experience/volunteer-nyd-group.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 76
+ },
+ "experience/volunteer-nyd-crowd.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 166
+ },
+ "experience/volunteer-nyd-selfie.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 89
+ },
+ "experience/volunteer-nyd-certificates.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 122
+ },
+ "experience/volunteer-francotech-portrait.webp": {
+  "w": 961,
+  "h": 1600,
+  "alpha": false,
+  "kb": 109
+ },
+ "experience/volunteer-dgf.webp": {
+  "w": 1460,
+  "h": 1600,
+  "alpha": false,
+  "kb": 179
+ },
+ "experience/volunteer-francotech-team.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 126
+ },
+ "experience/volunteer-educationusa.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 124
+ },
+ "social/post-pchum-ben.webp": {
+  "w": 809,
+  "h": 1600,
+  "alpha": false,
+  "kb": 128
+ },
+ "social/post-qlinic-demo.webp": {
+  "w": 809,
+  "h": 1600,
+  "alpha": false,
+  "kb": 87
+ },
+ "social/insights-1.webp": {
+  "w": 1600,
+  "h": 902,
+  "alpha": false,
+  "kb": 65
+ },
+ "social/insights-2.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 69
+ },
+ "social/reel-1.webp": {
+  "w": 920,
+  "h": 1600,
+  "alpha": false,
+  "kb": 72
+ },
+ "social/reel-2.webp": {
+  "w": 891,
+  "h": 1600,
+  "alpha": false,
+  "kb": 84
+ },
+ "social/reel-3.webp": {
+  "w": 877,
+  "h": 1600,
+  "alpha": false,
+  "kb": 58
+ },
+ "social/reel-4.webp": {
+  "w": 994,
+  "h": 1600,
+  "alpha": false,
+  "kb": 64
+ },
+ "social/page-movia.webp": {
+  "w": 1600,
+  "h": 870,
+  "alpha": false,
+  "kb": 84
+ },
+ "social/page-qlinicos.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 49
+ },
+ "social/page-khloem.webp": {
+  "w": 1600,
+  "h": 447,
+  "alpha": false,
+  "kb": 24
+ },
+ "social/page-soka.webp": {
+  "w": 1600,
+  "h": 625,
+  "alpha": false,
+  "kb": 44
+ },
+ "social/page-greenlink.webp": {
+  "w": 1600,
+  "h": 479,
+  "alpha": false,
+  "kb": 30
+ },
+ "social/page-personal.webp": {
+  "w": 1600,
+  "h": 515,
+  "alpha": false,
+  "kb": 30
+ },
+ "branding/fleuries-primary-logo.webp": {
+  "w": 1427,
+  "h": 1509,
+  "alpha": false,
+  "kb": 30
+ },
+ "branding/fleuries-logo-variation.webp": {
+  "w": 2000,
+  "h": 360,
+  "alpha": false,
+  "kb": 13
+ },
+ "branding/fleuries-concept-semicolon.webp": {
+  "w": 2000,
+  "h": 1125,
+  "alpha": false,
+  "kb": 16
+ },
+ "branding/fleuries-concept-butterfly.webp": {
+  "w": 1419,
+  "h": 2000,
+  "alpha": false,
+  "kb": 145
+ },
+ "branding/fleuries-symbol.webp": {
+  "w": 1539,
+  "h": 2000,
+  "alpha": false,
+  "kb": 33
+ },
+ "branding/fleuries-app-screens.webp": {
+  "w": 1268,
+  "h": 2000,
+  "alpha": false,
+  "kb": 78
+ },
+ "branding/fleuries-app-icons.webp": {
+  "w": 2000,
+  "h": 1189,
+  "alpha": false,
+  "kb": 33
+ },
+ "branding/fleuries-box-dieline.webp": {
+  "w": 2000,
+  "h": 1365,
+  "alpha": false,
+  "kb": 72
+ },
+ "branding/fleuries-box.webp": {
+  "w": 2000,
+  "h": 1323,
+  "alpha": false,
+  "kb": 76
+ },
+ "branding/fleuries-tshirts.webp": {
+  "w": 2000,
+  "h": 1107,
+  "alpha": false,
+  "kb": 35
+ },
+ "branding/fleuries-pattern-dark.webp": {
+  "w": 2000,
+  "h": 1123,
+  "alpha": false,
+  "kb": 70
+ },
+ "branding/fleuries-pattern-light.webp": {
+  "w": 2000,
+  "h": 1125,
+  "alpha": false,
+  "kb": 57
+ },
+ "branding/fleuries-tags.webp": {
+  "w": 1780,
+  "h": 2000,
+  "alpha": false,
+  "kb": 62
+ },
+ "branding/fleuries-business-card.webp": {
+  "w": 2000,
+  "h": 1416,
+  "alpha": false,
+  "kb": 65
+ },
+ "branding/khloem-primary-logo.webp": {
+  "w": 2000,
+  "h": 1415,
+  "alpha": false,
+  "kb": 174
+ },
+ "branding/khloem-logo-variation.webp": {
+  "w": 2000,
+  "h": 424,
+  "alpha": false,
+  "kb": 35
+ },
+ "branding/khloem-jars.webp": {
+  "w": 2000,
+  "h": 1125,
+  "alpha": false,
+  "kb": 131
+ },
+ "branding/khloem-labels.webp": {
+  "w": 1491,
+  "h": 2000,
+  "alpha": false,
+  "kb": 202
+ },
+ "branding/khloem-sticker-labels.webp": {
+  "w": 2000,
+  "h": 1458,
+  "alpha": false,
+  "kb": 119
+ },
+ "graphic/brochure-movia-trifold.webp": {
+  "w": 2000,
+  "h": 1441,
+  "alpha": false,
+  "kb": 166
+ },
+ "graphic/brochure-movia-inside.webp": {
+  "w": 2000,
+  "h": 1441,
+  "alpha": false,
+  "kb": 154
+ },
+ "graphic/infographic-movia.webp": {
+  "w": 2000,
+  "h": 1411,
+  "alpha": false,
+  "kb": 269
+ },
+ "graphic/brochure-movia-hands.webp": {
+  "w": 2000,
+  "h": 1494,
+  "alpha": true,
+  "kb": 206
+ },
+ "graphic/poster-king.webp": {
+  "w": 1601,
+  "h": 2000,
+  "alpha": false,
+  "kb": 157
+ },
+ "graphic/poster-visak-bochea.webp": {
+  "w": 2000,
+  "h": 1500,
+  "alpha": false,
+  "kb": 232
+ },
+ "graphic/poster-ploughing-paper.webp": {
+  "w": 2000,
+  "h": 1500,
+  "alpha": false,
+  "kb": 170
+ },
+ "graphic/poster-14.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alpha": false,
+  "kb": 128
+ },
+ "graphic/poster-water-festival.webp": {
+  "w": 2000,
+  "h": 1999,
+  "alpha": false,
+  "kb": 235
+ },
+ "graphic/poster-pchum-ben.webp": {
+  "w": 2000,
+  "h": 1999,
+  "alpha": false,
+  "kb": 360
+ },
+ "graphic/poster-33.webp": {
+  "w": 2000,
+  "h": 1999,
+  "alpha": false,
+  "kb": 156
+ },
+ "graphic/poster-independence.webp": {
+  "w": 2000,
+  "h": 1999,
+  "alpha": false,
+  "kb": 164
+ },
+ "graphic/poster-ploughing-ceremony.webp": {
+  "w": 2000,
+  "h": 1500,
+  "alpha": false,
+  "kb": 325
+ },
+ "graphic/promo-qlinic-pchum-ben.webp": {
+  "w": 1519,
+  "h": 2000,
+  "alpha": false,
+  "kb": 284
+ },
+ "graphic/promo-qlinic-care.webp": {
+  "w": 1519,
+  "h": 2000,
+  "alpha": false,
+  "kb": 228
+ },
+ "graphic/promo-qlinic-dental.webp": {
+  "w": 1519,
+  "h": 2000,
+  "alpha": false,
+  "kb": 216
+ },
+ "graphic/promo-soka-scan.webp": {
+  "w": 1599,
+  "h": 2000,
+  "alpha": false,
+  "kb": 122
+ },
+ "graphic/promo-movia-survey.webp": {
+  "w": 1414,
+  "h": 2000,
+  "alpha": false,
+  "kb": 178
+ },
+ "graphic/promo-qlinic-clinic.webp": {
+  "w": 1519,
+  "h": 2000,
+  "alpha": false,
+  "kb": 201
+ },
+ "graphic/promo-soka-wellness.webp": {
+  "w": 1487,
+  "h": 2000,
+  "alpha": false,
+  "kb": 232
+ },
+ "uiux/uiux-devices.webp": {
+  "w": 2000,
+  "h": 1564,
+  "alpha": true,
+  "kb": 275
+ },
+ "uiux/corefy-mobile.webp": {
+  "w": 2000,
+  "h": 2000,
+  "alpha": true,
+  "kb": 246
+ },
+ "uiux/corefy-web.webp": {
+  "w": 2000,
+  "h": 1322,
+  "alpha": true,
+  "kb": 197
+ },
+ "projects/energyflow-certificates-group.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 109
+ },
+ "projects/energyflow-audience.webp": {
+  "w": 1600,
+  "h": 1019,
+  "alpha": false,
+  "kb": 166
+ },
+ "projects/energyflow-backdrop.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 64
+ },
+ "projects/energyflow-hall.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 114
+ },
+ "projects/energyflow-certificates.webp": {
+  "w": 1200,
+  "h": 1600,
+  "alpha": false,
+  "kb": 205
+ },
+ "projects/energyflow-1-day-left.webp": {
+  "w": 1600,
+  "h": 1341,
+  "alpha": false,
+  "kb": 80
+ },
+ "projects/energyflow-poster.webp": {
+  "w": 1600,
+  "h": 1341,
+  "alpha": false,
+  "kb": 121
+ },
+ "projects/movia-demo-day.webp": {
+  "w": 1200,
+  "h": 1600,
+  "alpha": false,
+  "kb": 276
+ },
+ "projects/movia-team.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 131
+ },
+ "projects/movia-smesco.webp": {
+  "w": 1600,
+  "h": 1171,
+  "alpha": false,
+  "kb": 93
+ },
+ "projects/movia-booth.webp": {
+  "w": 1600,
+  "h": 1143,
+  "alpha": false,
+  "kb": 208
+ },
+ "projects/movia-exchange.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 173
+ },
+ "projects/movia-demo-day-2.webp": {
+  "w": 1205,
+  "h": 1600,
+  "alpha": false,
+  "kb": 200
+ },
+ "projects/movia-energyflow-feature.webp": {
+  "w": 1280,
+  "h": 1600,
+  "alpha": false,
+  "kb": 139
+ },
+ "projects/khloem-empowering-award.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 201
+ },
+ "projects/khloem-guests.webp": {
+  "w": 1070,
+  "h": 1600,
+  "alpha": false,
+  "kb": 87
+ },
+ "projects/khloem-officials.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 167
+ },
+ "projects/khloem-team.webp": {
+  "w": 1600,
+  "h": 1172,
+  "alpha": false,
+  "kb": 240
+ },
+ "projects/khloem-selfie.webp": {
+  "w": 1600,
+  "h": 1201,
+  "alpha": false,
+  "kb": 125
+ },
+ "projects/khloem-jars.webp": {
+  "w": 1600,
+  "h": 900,
+  "alpha": false,
+  "kb": 106
+ },
+ "projects/khloem-certificates.webp": {
+  "w": 1200,
+  "h": 1600,
+  "alpha": false,
+  "kb": 329
+ },
+ "projects/greenlink-app.webp": {
+  "w": 1565,
+  "h": 1600,
+  "alpha": true,
+  "kb": 190
+ },
+ "projects/greenlink-group.webp": {
+  "w": 1600,
+  "h": 684,
+  "alpha": false,
+  "kb": 111
+ },
+ "projects/greenlink-youth21.webp": {
+  "w": 1600,
+  "h": 1200,
+  "alpha": false,
+  "kb": 98
+ },
+ "projects/greenlink-visit.webp": {
+  "w": 1600,
+  "h": 1200,
+  "alpha": false,
+  "kb": 165
+ },
+ "projects/greenlink-meeting.webp": {
+  "w": 1600,
+  "h": 1200,
+  "alpha": false,
+  "kb": 82
+ },
+ "projects/greenlink-team.webp": {
+  "w": 1600,
+  "h": 1182,
+  "alpha": false,
+  "kb": 99
+ },
+ "projects/greenlink-panel.webp": {
+  "w": 1600,
+  "h": 1066,
+  "alpha": false,
+  "kb": 98
+ },
+ "video/promo-a6.webp": {
+  "w": 1280,
+  "h": 720,
+  "alpha": false,
+  "kb": 0
+ },
+ "video/greenlink-youth21.webp": {
+  "w": 1280,
+  "h": 720,
+  "alpha": false,
+  "kb": 0
+ },
+ "video/greenlink-campaign.webp": {
+  "w": 1280,
+  "h": 720,
+  "alpha": false,
+  "kb": 0
+ },
+ "video/clear-men-animation.webp": {
+  "w": 1080,
+  "h": 1080,
+  "alpha": false,
+  "kb": 0
+ },
+ "video/super-ofertas.webp": {
+  "w": 720,
+  "h": 1280,
+  "alpha": false,
+  "kb": 0
+ },
+ "video/movia-event-reel.webp": {
+  "w": 720,
+  "h": 1280,
+  "alpha": false,
+  "kb": 0
+ },
+ "photography/moringa-team.webp": {
+  "w": 1800,
+  "h": 1350,
+  "alpha": false,
+  "kb": 0
+ }
+}

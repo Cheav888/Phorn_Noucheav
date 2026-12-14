@@ -1,0 +1,141 @@
+@import '@fontsource/anton/400.css';
+@import '@fontsource/inter/300.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/roboto-condensed/300.css';
+@import '@fontsource/roboto-condensed/400.css';
+@import '@fontsource/roboto-condensed/500.css';
+@import '@fontsource/roboto-condensed/700.css';
+@import '@fontsource/shrikhand/400.css';
+@import '@fontsource/noto-sans-khmer/khmer-700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --red: #ed252b;
+  --ink: #111111;
+  --ink-2: #191919;
+  --mute: #bdbdbd;
+}
+
+html {
+  background: var(--ink);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  @apply font-body bg-ink text-white;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+@layer components {
+  .display {
+    @apply font-display uppercase text-[#F2F2F2];
+    line-height: 0.9;
+    letter-spacing: 0.002em;
+  }
+  .h-xl { font-size: clamp(3.6rem, 10.5vw, 10.5rem); }
+  .h-lg { font-size: clamp(3rem, 7vw, 7.25rem); }
+  .h-md { font-size: clamp(2.4rem, 4.8vw, 4.75rem); }
+  .h-sm { font-size: clamp(1.75rem, 2.8vw, 2.75rem); }
+  .wrap {
+    @apply relative z-10 mx-auto w-full px-5 sm:px-8 lg:px-12;
+    max-width: 1360px;
+  }
+  .label {
+    @apply font-body text-[13px] font-medium uppercase tracking-[0.16em] text-mute;
+  }
+  .lead {
+    @apply font-body text-base font-light leading-[1.7] text-[#d9d9d9] lg:text-[17px];
+  }
+  .body {
+    @apply font-body text-[15px] leading-[1.7] text-[#cfcfcf] sm:text-base;
+  }
+  .frame {
+    @apply overflow-hidden rounded-[6px] bg-ink-3;
+  }
+  .panel {
+    @apply rounded-[6px] bg-ink-2;
+  }
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 text-[15px] font-medium transition duration-300;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-ghost {
+    @apply btn border border-white/20 text-white hover:border-white hover:bg-white hover:text-ink;
+  }
+  .rule {
+    @apply border-t border-white/10;
+  }
+  .bullets li {
+    @apply relative pl-5;
+  }
+  .bullets li::before {
+    content: '';
+    @apply absolute left-0 top-[0.72em] h-[6px] w-[6px] rounded-full bg-brand;
+  }
+}
+
+/* Motion blur background drift */
+@keyframes drift {
+  0% { transform: translate3d(-2%, 0, 0) scale(1.08); }
+  50% { transform: translate3d(2%, 0, 0) scale(1.08); }
+  100% { transform: translate3d(-2%, 0, 0) scale(1.08); }
+}
+.drift { animation: drift 24s ease-in-out infinite; }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 38s linear infinite; }
+
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drift, .marquee { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+
+/* admin scrollbars */
+.thin-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.thin-scroll::-webkit-scrollbar-thumb { background: #333; border-radius: 8px; }
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+@keyframes glow {
+  0% { transform: translate3d(-6%, -4%, 0) scale(1); }
+  50% { transform: translate3d(6%, 5%, 0) scale(1.12); }
+  100% { transform: translate3d(-6%, -4%, 0) scale(1); }
+}
+.glow { animation: glow 18s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
